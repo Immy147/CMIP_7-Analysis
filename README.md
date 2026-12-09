@@ -161,7 +161,7 @@ section headers, and helper functions with docstrings.
 
 ## 📄 License
 
-[Add your license here — e.g. MIT, Apache 2.0]
+ MIT, Apache 2.0
 
 ## 🙏 Acknowledgments
 
